@@ -18,12 +18,12 @@
 		<PackageVersion Include="Microsoft.EntityFrameworkCore" Version="8.0.8" />
 		<PackageVersion Include="Microsoft.Extensions.Logging.Abstractions" Version="8.0.1" />
 		<PackageVersion Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="8.0.8" />
-		<PackageVersion Include="Microsoft.Extensions.Diagnostics.HealthChecks" Version="8.0.8" />
+		<PackageVersion Include="Microsoft.Extensions.Diagnostics.HealthChecks" Version="8.0.11" />
 		<PackageVersion Include="Microsoft.AspNetCore.OpenApi" Version="8.0.8" />
 		<PackageVersion Include="Microsoft.EntityFrameworkCore.Tools" Version="8.0.8" />
 
 		<!-- Health Checks (Updated for .NET 8) -->
-		<PackageVersion Include="AspNetCore.HealthChecks.SqlServer" Version="8.0.2" />
+		<PackageVersion Include="AspNetCore.HealthChecks.SqlServer" Version="9.0.0" />
 		<PackageVersion Include="AspNetCore.HealthChecks.UI.Client" Version="8.0.1" />
 
 		<!-- Other packages that should work with .NET 8 -->
