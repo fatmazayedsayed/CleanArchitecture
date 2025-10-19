@@ -1,0 +1,58 @@
+<Project>
+	<PropertyGroup>
+		<ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<!-- Aspire Packages (Version 8.2.2 for .NET 8 compatibility) -->
+		
+		<PackageVersion Include="Aspire.Hosting.SqlServer" Version="8.2.2" />
+		<PackageVersion Include="Aspire.Hosting.AppHost" Version="8.2.2" />
+		<PackageVersion Include="Aspire.Hosting" Version="8.2.2" />
+		<PackageVersion Include="Aspire.Hosting.Node" Version="8.2.2" />
+		<PackageVersion Include="Aspire.Hosting.Redis" Version="8.2.2" />
+		<PackageVersion Include="Aspire.Hosting.PostgreSQL" Version="8.2.2" />
+
+		<!-- Microsoft .NET 8 Packages (CONSISTENT VERSIONS) -->
+		<PackageVersion Include="Microsoft.EntityFrameworkCore.SqlServer" Version="8.0.8" />
+		<PackageVersion Include="Microsoft.EntityFrameworkCore" Version="8.0.8" />
+		<PackageVersion Include="Microsoft.Extensions.Logging.Abstractions" Version="8.0.1" />
+		<PackageVersion Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="8.0.8" />
+		<PackageVersion Include="Microsoft.Extensions.Diagnostics.HealthChecks" Version="8.0.8" />
+		<PackageVersion Include="Microsoft.AspNetCore.OpenApi" Version="8.0.8" />
+		<PackageVersion Include="Microsoft.EntityFrameworkCore.Tools" Version="8.0.8" />
+
+		<!-- Health Checks (Updated for .NET 8) -->
+		<PackageVersion Include="AspNetCore.HealthChecks.SqlServer" Version="8.0.2" />
+		<PackageVersion Include="AspNetCore.HealthChecks.UI.Client" Version="8.0.1" />
+
+		<!-- Other packages that should work with .NET 8 -->
+		<PackageVersion Include="SonarAnalyzer.CSharp" Version="10.15.0.120848" />
+		<PackageVersion Include="Scrutor" Version="6.1.0" />
+		<PackageVersion Include="FluentValidation.DependencyInjectionExtensions" Version="12.0.0" />
+		<PackageVersion Include="EFCore.NamingConventions" Version="8.0.3" />
+		<PackageVersion Include="Newtonsoft.Json" Version="13.0.3" />
+		<PackageVersion Include="Microsoft.VisualStudio.Azure.Containers.Tools.Targets" Version="1.22.1" />
+		<PackageVersion Include="Swashbuckle.AspNetCore" Version="6.5.0" />
+		<PackageVersion Include="Shouldly" Version="4.3.0" />
+		<PackageVersion Include="Microsoft.NET.Test.Sdk" Version="17.10.0" />
+		<PackageVersion Include="NetArchTest.Rules" Version="1.3.2" />
+		<PackageVersion Include="xunit" Version="2.9.3" />
+		<PackageVersion Include="xunit.runner.visualstudio" Version="3.1.4" />
+		<PackageVersion Include="coverlet.collector" Version="6.0.4" />
+
+		<!-- Resilience & Service Discovery (choose compatible versions) -->
+		<PackageVersion Include="Microsoft.Extensions.Http.Resilience" Version="8.10.0" />
+		<PackageVersion Include="Microsoft.Extensions.ServiceDiscovery" Version="8.2.2" />
+
+		<!-- OpenTelemetry packages -->
+		<PackageVersion Include="OpenTelemetry.Exporter.OpenTelemetryProtocol" Version="1.8.1" />
+		<PackageVersion Include="OpenTelemetry.Extensions.Hosting" Version="1.8.1" />
+		<PackageVersion Include="OpenTelemetry.Instrumentation.AspNetCore" Version="1.8.1" />
+		<PackageVersion Include="OpenTelemetry.Instrumentation.Http" Version="1.8.1" />
+		<PackageVersion Include="OpenTelemetry.Instrumentation.Runtime" Version="1.8.1" />
+		<PackageVersion Include="Npgsql.OpenTelemetry" Version="8.0.3" />
+ 
+   	
+	</ItemGroup>
+</Project>
