@@ -6,7 +6,7 @@
 	<ItemGroup>
 		<!-- Aspire Packages (Version 8.2.2 for .NET 8 compatibility) -->
 		
-		<PackageVersion Include="Aspire.Hosting.SqlServer" Version="8.2.2" />
+		<PackageVersion Include="Aspire.Hosting.SqlServer" Version="9.5.2" />
 		<PackageVersion Include="Aspire.Hosting.AppHost" Version="8.2.2" />
 		<PackageVersion Include="Aspire.Hosting" Version="8.2.2" />
 		<PackageVersion Include="Aspire.Hosting.Node" Version="8.2.2" />
